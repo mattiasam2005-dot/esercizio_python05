@@ -1,0 +1,4 @@
+Marco Verdi
+###
+Marco Verdi è un Backend Developer con 5 anni di esperienza.
+Lavora principalmente con Python e Django.
